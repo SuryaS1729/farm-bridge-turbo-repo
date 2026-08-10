@@ -1,0 +1,3 @@
+{
+  "extends": "@farm-bridge-turbo-repo/config/tsconfig.base.json"
+}

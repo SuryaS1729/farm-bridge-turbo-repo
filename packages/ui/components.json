@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-lyra",
+  "rsc": false,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@farm-bridge-turbo-repo/ui/components",
+    "utils": "@farm-bridge-turbo-repo/ui/lib/utils",
+    "hooks": "@farm-bridge-turbo-repo/ui/hooks",
+    "lib": "@farm-bridge-turbo-repo/ui/lib",
+    "ui": "@farm-bridge-turbo-repo/ui/components"
+  },
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "registries": {}
+}

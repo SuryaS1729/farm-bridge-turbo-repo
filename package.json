@@ -1,0 +1,33 @@
+{
+  "name": "farm-bridge-turbo-repo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "check-types": "turbo run check-types",
+    "dev:native": "turbo run dev -F native",
+    "dev:web": "turbo run dev -F web",
+    "dev:server": "turbo run dev -F @farm-bridge-turbo-repo/backend",
+    "dev:setup": "turbo run dev:setup -F @farm-bridge-turbo-repo/backend",
+    "check": "oxlint && oxfmt --write"
+  },
+  "dependencies": {
+    "@farm-bridge-turbo-repo/env": "workspace:*",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@farm-bridge-turbo-repo/config": "workspace:*",
+    "@types/node": "^22.20.1",
+    "oxfmt": "^0.61.0",
+    "oxlint": "^1.76.0",
+    "turbo": "^2.10.7",
+    "typescript": "^6.0.3"
+  },
+  "packageManager": "pnpm@9.14.2"
+}
